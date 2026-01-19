@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Task12</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css"
+  >
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="script.js"></script>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+<script src="script.js"></script>
+</head>
+<body>
+
+<header class="hero" data-aos="fade-down">
+
+<div class="hero__content" data-aos="fade-up">
+
+    <span class="badge">Meow</span>
+    <h1>Галерея</h1>
+    <p>Галерея с использованием GLightbox и masonry сетка и AOS</p>
+  </div>
+</header>
+
+<main class="gallery" data-aos="fade-up">
+
+
+<a href="./wipp1.jpg" class="gallery__item glightbox" data-aos="zoom-in">
+  <img src="./wipp1.jpg" alt="картинка">
+</a>
+<a href="./wipp2.jpg" class="gallery__item glightbox" data-aos="zoom-in">
+  <img src="./wipp2.jpg" alt="картинка">
+</a>
+<a href="./wipp3.jpg" class="gallery__item glightbox" data-aos="zoom-in">
+  <img src="./wipp3.jpg" alt="картинка">
+</a>
+<a href="./wipp4.jpg" class="gallery__item glightbox" data-aos="zoom-in">
+  <img src="./wipp4.jpg" alt="картинка">
+</a>
+<a href="./wipp5.jpg" class="gallery__item glightbox" data-aos="zoom-in">
+  <img src="./wipp5.jpg" alt="картинка">
+</a>
+
+<a href="./wipp6.jpg" class="gallery__item glightbox" data-aos="zoom-in">
+  <img src="./wipp6.jpg" alt="картинка">
+</a>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+
+<script>
+  const lightbox = GLightbox({
+    selector: '.glightbox',
+    touchNavigation: true,
+    loop: true,
+    closeButton: true
+  });
+</script>
+
+</body>
+</html>
